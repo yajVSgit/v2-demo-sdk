@@ -71,6 +71,12 @@ export const swap = async () => {
     },
     remainingAccounts,
     txVersion,
+
+    // optional: set up priority fee here
+    // computeBudgetConfig: {
+    //   units: 600000,
+    //   microLamports: 1000000,
+    // },
   })
 
   const { txId } = await execute()
